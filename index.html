@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hola Mundo Bonito</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    h1 {
+      font-size: clamp(48px, 8vw, 96px);
+      color: #fff;
+      text-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+      background: linear-gradient(90deg, #ff8a00, #e52e71, #9b00e8, #2575fc);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: glow 3s infinite alternate;
+    }
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ff8a00, 0 0 20px #e52e71, 0 0 30px #9b00e8; }
+      to { text-shadow: 0 0 20px #2575fc, 0 0 30px #9b00e8, 0 0 40px #e52e71; }
+    }
+  </style>
+</head>
+<body>
+  <h1>✨ Hola, mundo ✨</h1>
+</body>
+</html>
